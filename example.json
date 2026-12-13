@@ -1,0 +1,102 @@
+{
+  "run": "9a6e999e6f594b3a9c2dc9caea64181d",
+  "rooms": 1,
+  "customers": 5,
+  "hotel": 1,
+  "category": "Standard",
+  "nights": 1,
+  "channels": [
+    "Website",
+    "Booking.com",
+    "Expedia",
+    "Reception"
+  ],
+  "old": 4,
+  "confirmed": 1,
+  "remaining": 0,
+  "conflicts": 3,
+  "rows": [
+    {
+      "Request": 1,
+      "Channel": "Website",
+      "Independent": "Accepted",
+      "PostgreSQL": "Declined",
+      "Booking": null
+    },
+    {
+      "Request": 2,
+      "Channel": "Booking.com",
+      "Independent": "Accepted",
+      "PostgreSQL": "Accepted",
+      "Booking": 98
+    },
+    {
+      "Request": 3,
+      "Channel": "Expedia",
+      "Independent": "Accepted",
+      "PostgreSQL": "Declined",
+      "Booking": null
+    },
+    {
+      "Request": 4,
+      "Channel": "Reception",
+      "Independent": "Accepted",
+      "PostgreSQL": "Declined",
+      "Booking": null
+    },
+    {
+      "Request": 5,
+      "Channel": "Website",
+      "Independent": "Declined",
+      "PostgreSQL": "Declined",
+      "Booking": null
+    }
+  ],
+  "events": [
+    {
+      "run": "9a6e999e6f594b3a9c2dc9caea64181d",
+      "hotel": 1,
+      "category": "Standard",
+      "check_in": "2027-01-15",
+      "nights": 1,
+      "request": 2,
+      "channel": "Booking.com",
+      "reservation": 98,
+      "remaining": 0
+    }
+  ],
+  "delivery": {
+    "topic": "iberstay-availability-v1",
+    "partition": 0,
+    "offsets": [
+      61
+    ],
+    "displays": [
+      {
+        "Display": "Website",
+        "Events": 1,
+        "Available": 0,
+        "Offset": 61
+      },
+      {
+        "Display": "Booking.com",
+        "Events": 1,
+        "Available": 0,
+        "Offset": 61
+      },
+      {
+        "Display": "Expedia",
+        "Events": 1,
+        "Available": 0,
+        "Offset": 61
+      },
+      {
+        "Display": "Reception",
+        "Events": 1,
+        "Available": 0,
+        "Offset": 61
+      }
+    ],
+    "elapsed": 0.38
+  }
+}
